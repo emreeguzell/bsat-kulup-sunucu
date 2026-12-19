@@ -1,0 +1,2 @@
+drwxrwxr-x 2 ubuntu kulup 4096 Dec 19 19:59 /srv/kulup
+kulup:x:1001:ubuntu
