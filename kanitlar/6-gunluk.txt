@@ -1,0 +1,8 @@
+Dec 19 20:22:40 bsat systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...
+Dec 19 20:22:40 bsat systemd[1]: nginx.service: Deactivated successfully.
+Dec 19 20:22:40 bsat systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.
+Dec 19 20:22:40 bsat systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 19 20:22:40 bsat systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+::1 - - [19/Dec/2026:20:41:03 +0300] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.18.0"
+192.168.252.1 - - [19/Dec/2026:20:42:07 +0300] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.7.1"
+192.168.252.1 - - [19/Dec/2026:20:42:08 +0300] "GET / HTTP/1.1" 200 499 "-" "curl/8.7.1"
